@@ -1,53 +1,39 @@
 {
   "deck": [
     {
-      "name": "芙莉莲",
+      "name": "卡卡西",
       "photo": "",
+      "color": "#3A4A5E",
       "lines": []
     },
     {
-      "name": "阿尼亚",
+      "name": "流川枫",
       "photo": "",
+      "color": "#A3221C",
       "lines": []
     },
     {
-      "name": "雷姆",
+      "name": "爆豪",
       "photo": "",
+      "color": "#B4521A",
       "lines": []
     },
     {
-      "name": "祢豆子",
+      "name": "DIO",
       "photo": "",
+      "color": "#7A5C10",
       "lines": []
     },
     {
-      "name": "五条悟",
+      "name": "黑尾",
       "photo": "",
+      "color": "#8F1D22",
       "lines": []
     },
     {
-      "name": "喜多川海梦",
+      "name": "伏黑",
       "photo": "",
-      "lines": []
-    },
-    {
-      "name": "后藤一里",
-      "photo": "",
-      "lines": []
-    },
-    {
-      "name": "牧濑红莉栖",
-      "photo": "",
-      "lines": []
-    },
-    {
-      "name": "御坂美琴",
-      "photo": "",
-      "lines": []
-    },
-    {
-      "name": "薇尔莉特",
-      "photo": "",
+      "color": "#1F2A44",
       "lines": []
     }
   ]

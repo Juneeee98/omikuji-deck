@@ -2,7 +2,7 @@
   "deck": [
     {
       "name": "卡卡西",
-      "photo": "",
+      "photo": "photos/IMG_5034.jpeg",
       "color": "#3A4A5E",
       "lines": [
         "抱歉，又迟到了。",
@@ -13,7 +13,7 @@
     },
     {
       "name": "流川枫",
-      "photo": "",
+      "photo": "photos/IMG_5039.jpeg",
       "color": "#A3221C",
       "lines": [
         "别吵，我要睡了。",
@@ -24,7 +24,7 @@
     },
     {
       "name": "爆豪",
-      "photo": "",
+      "photo": "photos/IMG_5036.jpeg",
       "color": "#B4521A",
       "lines": [
         "哈？当然是我第一！",
@@ -35,7 +35,7 @@
     },
     {
       "name": "DIO",
-      "photo": "",
+      "photo": "photos/IMG_5037.jpeg",
       "color": "#7A5C10",
       "lines": [
         "抽到我，是你的荣幸。",
@@ -46,7 +46,7 @@
     },
     {
       "name": "黑尾",
-      "photo": "",
+      "photo": "photos/IMG_5035.jpeg",
       "color": "#8F1D22",
       "lines": [
         "哦呀，抽到我了？",
@@ -57,7 +57,7 @@
     },
     {
       "name": "伏黑",
-      "photo": "",
+      "photo": "photos/IMG_5038.jpeg",
       "color": "#1F2A44",
       "lines": [
         "别做多余的事，早睡。",
